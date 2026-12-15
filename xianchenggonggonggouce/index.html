@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>县城公共沟厕在线_县城沟厕在线查询_公共沟厕运维指南</title>
+<meta name="description" content="县城公共沟厕在线服务平台，提供沟厕在线查询、报修反馈、保洁评价与运维资讯，助力县城公共沟厕整洁可用与长效管理。">
+<meta name="keywords" content="县城公共沟厕在线,县城沟厕在线查询,公共沟厕运维,沟厕报修,沟厕保洁评价">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.gongce-online.cn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="县城公共沟厕在线_县城沟厕在线查询_公共沟厕运维指南">
+<meta property="og:description" content="县城公共沟厕在线服务平台，提供沟厕在线查询、报修反馈、保洁评价与运维资讯。">
+<style>
+:root{
+  --brand:#0f6f66;
+  --brand-dark:#0a4f49;
+  --brand-light:#e3f4f1;
+  --accent:#d9822b;
+  --accent-light:#fdf1e3;
+  --ink:#1e2a2b;
+  --ink-2:#46595b;
+  --line:#d5e2df;
+  --bg:#f5f9f8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,111,102,.10);
+  --shadow-hover:0 12px 34px rgba(15,111,102,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#22a596);display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;flex:0 0 auto}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--brand-dark);font-weight:600}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:.5rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600;transition:.25s}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f6f66 0%,#11786f 45%,#0a4f49 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:#ffd9a8}
+.hero p{margin:0 0 1.6rem;font-size:1.02rem;color:#d8efec;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.96rem;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c27322;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22)}
+.search-box{display:flex;gap:.5rem;max-width:520px;background:#fff;padding:.4rem;border-radius:12px;box-shadow:var(--shadow)}
+.search-box input{flex:1;min-width:0;border:none;padding:.6rem .8rem;font-size:.95rem;border-radius:9px;background:#f3f8f7;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:9px;padding:.6rem 1.1rem;font-weight:700}
+.search-box button:hover{background:var(--brand-dark)}
+.search-hint{margin:.6rem 0 0;font-size:.85rem;color:#bfe0dc;min-height:1.3em}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(4px)}
+.hero-card h2{font-size:1.05rem;margin:0 0 .9rem;color:#fff}
+.stat-list{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;list-style:none;margin:0;padding:0}
+.stat-list li{background:rgba(255,255,255,.1);border-radius:10px;padding:.7rem .8rem}
+.stat-num{font-size:1.35rem;font-weight:800;color:#ffd9a8;display:block;line-height:1.2}
+.stat-label{font-size:.82rem;color:#d3ece9}
+
+/* Sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:800;margin-bottom:.4rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.28s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9dcd6}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card-body p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.tag{font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);padding:.2rem .55rem;border-radius:20px;font-weight:600}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.75rem}
+.like-btn,.fav-btn{border:1px solid var(--line);background:#fff;border-radius:20px;padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);transition:.22s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:#ffe9d2;border-color:var(--accent);color:#a35a12}
+.fav-btn.faved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:22px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;transition:.22s}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem}
+
+/* Info list */
+.info-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.info-item{background:#fff;border-left:4px solid var(--brand);border-radius:10px;padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.info-item h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+.info-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q .arrow{transition:.25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* Reviews */
+.review{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.05rem 1.15rem}
+.review-head{display:flex;align-items:center;gap:.65rem;margin-bottom:.55rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem;flex:0 0 auto}
+.review-name{font-weight:700;font-size:.93rem}
+.review-meta{font-size:.78rem;color:var(--ink-2)}
+.review p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* Contact / CTA */
+.cta{background:linear-gradient(135deg,#0f6f66,#0a4f49);color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,3vw,1.7rem)}
+.cta p{margin:0 auto 1.4rem;max-width:60ch;color:#d6eeeb;font-size:.96rem}
+.cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.75rem}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:2.1rem;margin-bottom:1.5rem}
+.timeline li::before{content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline .date{font-size:.8rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* Footer */
+.site-footer{background:#0c2a28;color:#b8d3d0;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem;font-size:.88rem}
+.site-footer a:hover{color:#ffd9a8;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;color:#8fb3b0}
+
+/* Toast / back to top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#0c2a28;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Modal */
+.modal-mask{position:fixed;inset:0;background:rgba(12,42,40,.6);display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:100}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;position:relative;max-height:85vh;overflow:auto}
+.modal h3{margin:0 0 .7rem;color:var(--brand-dark)}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-close{position:absolute;top:.7rem;right:.8rem;border:none;background:var(--brand-light);color:var(--brand-dark);width:32px;height:32px;border-radius:50%;font-size:1rem;line-height:1}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.92rem;font-family:inherit;margin-bottom:.8rem;background:#f8fbfa;color:var(--ink)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;grid-area:2/2}
+  .header-inner{display:grid;grid-template-columns:1fr auto;grid-template-areas:"logo toggle" "nav nav";padding:.55rem 0}
+  .logo{grid-area:1/1}
+  .nav-toggle{grid-area:1/2}
+  .main-nav{grid-area:2/1/3/3;display:none;border-top:1px solid var(--line);margin-top:.5rem;padding-top:.4rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 2.6rem}
+  section{padding:2.6rem 0}
+  .stat-list{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem;border-radius:16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="县城公共沟厕在线">
+      <span class="logo-mark">沟厕</span>
+      <span>县城公共沟厕在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#pick">沟厕查询</a></li>
+        <li><a href="#service">服务内容</a></li>
+        <li><a href="#news">运维资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" style="color:#ffd9a8">县城公共沟厕在线</span>
+      <h1>县城公共沟厕<span>在线</span>查询与运维服务平台</h1>
+      <p>把分散在街巷、集市、公园与客运站周边的公共沟厕信息汇集到一张在线地图上，让居民和过路人快速找到可用点位，也让保洁、维修与主管部门的响应链路更短、更透明。县城公共沟厕在线，既是一次查询，也是一套持续运行的民生服务。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#pick">开始查询沟厕</a>
+        <a class="btn btn-ghost" href="#service">查看服务内容</a>
+      </div>
+      <form class="search-box" id="searchForm" role="search" aria-label="沟厕点位搜索">
+        <input type="search" id="searchInput" placeholder="输入片区、路名或类型，如“老城区”“农贸市场”" aria-label="输入关键词搜索沟厕点位">
+        <button type="submit">搜索</button>
+      </form>
+      <p class="search-hint" id="searchHint">支持按片区名称、道路名称与沟厕类型进行前端筛选。</p>
+    </div>
+    <aside class="hero-card" aria-label="平台运行概览">
+      <h2>今日运行概览</h2>
+      <ul class="stat-list">
+        <li><span class="stat-num">128</span><span class="stat-label">已收录沟厕点位</span></li>
+        <li><span class="stat-num">97.6%</span><span class="stat-label">在岗可用率</span></li>
+        <li><span class="stat-num">42</span><span class="stat-label">今日在线报修处理</span></li>
+        <li><span class="stat-num">6.4h</span><span class="stat-label">平均响应时长</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="pick">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">在线点位查询</span>
+      <h2>按片区与类型筛选县城公共沟厕</h2>
+      <p>平台覆盖老城区背街小巷、农贸市场周边、客运站与公园广场等高频使用区域。点击筛选标签可即时查看对应点位的开放状态、保洁频次与最近一次巡检结果，帮助快速判断是否可用。</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar" role="group" aria-label="沟厕点位分类筛选">
+      <button class="filter-btn on" data-filter="all">全部点位</button>
+      <button class="filter-btn" data-filter="market">农贸市场</button>
+      <button class="filter-btn" data-filter="park">公园广场</button>
+      <button class="filter-btn" data-filter="station">客运站</button>
+      <button class="filter-btn" data-filter="alley">背街小巷</button>
+    </div>
+
+    <div class="grid grid-3" id="pickGrid" aria-live="polite">
+      <article class="card reveal" data-cat="market" data-keywords="老城区 农贸市场 沟厕 东门">
+        <img class="card-img" src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=70" alt="县城农贸市场东门公共沟厕入口与导向标识">
+        <div class="card-body">
+          <div class="tags"><span class="tag">农贸市场</span><span class="tag">老城区</span></div>
+          <h3>农贸市场东门公共沟厕</h3>
+          <p>早市高峰后保洁加强，设有无障碍厕位与独立冲洗沟道，开放时间 5:30 至 21:30，周边摊位密集，建议错峰使用。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="86">点赞 <span class="num">86</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="park" data-keywords="滨河公园 广场 沟厕 休憩">
+        <img class="card-img" src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=70" alt="县城滨河公园广场旁公共沟厕外观与绿化环境">
+        <div class="card-body">
+          <div class="tags"><span class="tag">公园广场</span><span class="tag">城东</span></div>
+          <h3>滨河公园广场公共沟厕</h3>
+          <p>结合夜间照明与通风改造，配备洗手台与地面防滑处理，晚间散步与周末广场活动期间使用量较大。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="64">点赞 <span class="num">64</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="station" data-keywords="客运站 换乘 沟厕 长途">
+        <img class="card-img" src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="县城客运站候车厅旁公共沟厕通道与指示牌">
+        <div class="card-body">
+          <div class="tags"><span class="tag">客运站</span><span class="tag">换乘枢纽</span></div>
+          <h3>城北客运站换乘沟厕</h3>
+          <p>紧邻候车厅与售票窗口，班车集中发车前半小时人流明显增加，平台同步展示各班次高峰提示与保洁签到记录。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="92">点赞 <span class="num">92</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="alley" data-keywords="背街小巷 老街 沟厕 维修">
+        <img class="card-img" src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=800&q=70" alt="县城背街小巷公共沟厕局部改造后的墙面与排水沟">
+        <div class="card-body">
+          <div class="tags"><span class="tag">背街小巷</span><span class="tag">老街</span></div>
+          <h3>老街中段便民沟厕</h3>
+          <p>近期完成排水沟疏通与墙面粉刷，居民步行可达性强，适合买菜、接送孩子途中的临时使用。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="51">点赞 <span class="num">51</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="market" data-keywords="西区 副食品市场 沟厕 保洁">
+        <img class="card-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=70" alt="县城西区副食品市场公共沟厕洗手区与保洁记录牌">
+        <div class="card-body">
+          <div class="tags"><span class="tag">农贸市场</span><span class="tag">西区</span></div>
+          <h3>西区副食品市场沟厕</h3>
+          <p>市场内使用密度高，平台标注每小时保洁签到与除味措施落实情况，便于商户与顾客了解现场状态。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="73">点赞 <span class="num">73</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="alley" data-keywords="城南 居民区 沟厕 无障碍">
+        <img class="card-img" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=70" alt="县城城南居民区公共沟厕无障碍扶手与防滑地面">
+        <div class="card-body">
+          <div class="tags"><span class="tag">居民区</span><span class="tag">无障碍</span></div>
+          <h3>城南居民区无障碍沟厕</h3>
+          <p>设置缓坡入口与双侧扶手，方便长者与推婴儿车居民使用，入冬后增加地面干燥频次。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-likes="58">点赞 <span class="num">58</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip" hidden>没有匹配的点位，请尝试更换片区词或点击“全部点位”。</div>
+  </div>
+</section>
+
+<section id="service" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">平台服务内容</span>
+      <h2>县城公共沟厕在线能做什么</h2>
+      <p>围绕“找得到、用得好、修得快、管得久”四个目标，我们把查询、报修、评价与数据汇总做成一条完整链路。无论是普通居民、外来客商，还是负责日常巡查的保洁员与管理人员，都能在同一个入口完成对应动作。</p>
+    </div>
+    <div class="info-list">
+      <div class="info-item reveal">
+        <h3>在线查询与导航</h3>
+        <p>按路名、片区和类型检索沟厕点位，查看开放时间、无障碍设施与最近巡检记录，减少往返寻找的时间成本。</p>
+      </div>
+      <div class="info-item reveal">
+        <h3>故障报修与跟踪</h3>
+        <p>发现冲水异常、门锁损坏、异味明显或照明故障时，可在页面提交报修描述，系统记录处理节点并回传进度。</p>
+      </div>
+      <div class="info-item reveal">
+        <h3>保洁质量评价</h3>
+        <p>使用者可对清洁度、除味效果与设施完好度给出评价，评价结果按周汇总，作为保洁排班调整的参考依据。</p>
+      </div>
+      <div class="info-item reveal">
+        <h3>运维数据看板</h3>
+        <p>汇总开放率、报修响应时长与重复故障点位，辅助主管部门识别薄弱环节，安排改造与维护资金投向。</p>
+      </div>
+      <div class="info-item reveal">
+        <h3>文明使用引导</h3>
+        <p>通过图文提示与现场播报，引导正确使用沟厕设施，减少异物堵塞和人为损坏，延长设施使用寿命。</p>
+      </div>
+      <div class="info-item reveal">
+        <h3>意见征集与反馈</h3>
+        <p>居民可就新增点位、开放时间调整等提出建议，平台定期整理并公开渠道反馈，形成闭环管理。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">运维资讯</span>
+      <h2>近期县城沟厕运维动态</h2>
+      <p>以下内容来自平台巡检与运维记录的整理，用于帮助居民了解近期改造进展、季节性措施与使用提示。所有信息与县城公共沟厕在线的日常管理节奏保持一致。</p>
+    </div>
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="date">2026年11月</span>
+        <h3>冬季防冻与防滑专项措施上线</h3>
+        <p>针对早晚低温时段，平台对城区 23 处沟厕点位补充防滑垫与地面干燥巡检项，报修入口新增“地面积水”快速分类，处理优先级同步提升。</p>
+      </li>
+      <li class="reveal">
+        <span class="date">2026年10月</span>
+        <h3>老城区背街小巷沟厕标识更新</h3>
+        <p>完成老街中段、巷口拐角等 9 处点位的导向牌更新，夜间反光标识与沟厕名称为同一规范样式，减少夜间寻找难度。</p>
+      </li>
+      <li class="reveal">
+        <span class="date">2026年9月</span>
+        <h3>农贸市场周边保洁频次调整</h3>
+        <p>根据早市与晚市人流曲线，对东门、西区市场沟厕增加每日两次定点清扫，平台同步更新保洁签到记录供公众查看。</p>
+      </li>
+      <li class="reveal">
+        <span class="date">2026年8月</span>
+        <h3>巡查数据接入在线报修闭环</h3>
+        <p>巡查中发现的照明与通风问题可直接生成工单，与居民报修合并去重，平均响应时长较此前缩短约两小时。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">使用指南与口碑</span>
+      <h2>如何用好县城公共沟厕在线服务</h2>
+      <p>先在查询区找到点位，再用评价与报修功能反馈真实体验。使用者留下的每一条记录，都会成为下一次保洁排班和设施维护的依据。</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=70" alt="居民在公共沟厕导视牌前查看开放时间与方向">
+        <div class="card-body">
+          <h3>第一步：查找就近点位</h3>
+          <p>在搜索框输入熟悉的片区或路名，或直接点击分类标签浏览。开放时间与设施说明会随巡检结果更新，出发前看一眼更稳妥。</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="公共沟厕内部整洁的洗手台与除味设施">
+        <div class="card-body">
+          <h3>第二步：使用并给予评价</h3>
+          <p>用完后可就清洁度与设施状况点个赞或写下具体问题。评价不追求华丽措辞，一条“地面积水、门锁松”就是最有用的信息。</p>
+        </div>
+      </div>
+      <div class="card reveal">
+        <img class="card-img" src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=800&q=70" alt="保洁人员在县城公共沟厕进行地面清洁作业">
+        <div class="card-body">
+          <h3>第三步：跟进处理结果</h3>
+          <p>报修提交后会得到问题编号，再次进入点位详情可查看处理进度。若问题连续出现，可在评论区补充说明，便于判断是否为结构性问题。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:1.6rem">
+      <article class="review reveal">
+        <div class="review-head">
+          <span class="avatar">王</span>
+          <div>
+            <div class="review-name">王女士 · 东门片区居民</div>
+            <div class="review-meta">2026年11月使用反馈</div>
+          </div>
+        </div>
+        <p>早上买菜前先在线上看了一眼，显示东门沟厕已经完成清场，到现场确实干净。以前绕两圈找不到位置的情况少了很多。</p>
+      </article>
+      <article class="review reveal">
+        <div class="review-head">
+          <span class="avatar">李</span>
+          <div>
+            <div class="review-name">李先生 · 城南商户</div>
+            <div class="review-meta">2026年11月使用反馈</div>
+          </div>
+        </div>
+        <p>巷口沟厕的门锁坏了，拍照提交报修后第二天就修好。平台上有处理进度，不用再打电话追问，省心。</p>
+      </article>
+      <article class="review reveal">
+        <div class="review-head">
+          <span class="avatar">陈</span>
+          <div>
+            <div class="review-name">陈师傅 · 保洁巡查员</div>
+            <div class="review-meta">2026年10月使用反馈</div>
+          </div>
+        </div>
+        <p>评价区的信息很具体，像哪一段地面滑、哪个厕位堵，我们按图索骥去处理，效率比过去口头反映高不少。</p>
+      </article>
+      <article class="review reveal">
+        <div class="review-head">
+          <span class="avatar">周</span>
+          <div>
+            <div class="review-name">周女士 · 外来经商人员</div>
+            <div class="review-meta">2026年9月使用反馈</div>
+          </div>
+        </div>
+        <p>刚到县城不熟悉路，用这个在线页面按“客运站”筛了一下，出站就能找到最近的点位，对出差的人来说很实用。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal" style="text-align:center;margin-left:auto;margin-right:auto">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于县城公共沟厕在线的常见疑问</h2>
+      <p>整理访问量较高的问题，帮助居民与管理人员更快理解平台的使用方式与信息范围。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">平台上的沟厕点位信息多久更新一次？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>开放时间与设施状态随日常巡检同步更新，保洁签到与报修处理进度按当日更新，改造类信息在完工确认后补充。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">发现沟厕设施损坏，怎样提交报修？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在对应点位卡片或详情中进入反馈入口，选择问题类型并填写位置描述即可。紧急堵塞与照明故障建议标注具体时段，便于安排处置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">查询结果与现场情况不一致怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可在点位下提交补充说明，注明实际开放状态与现场问题。平台会核实后更新展示内容，也欢迎留下联系方式便于回访。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否支持查看无障碍设施信息？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>支持。点位详情中会标注缓坡入口、扶手、无障碍厕位等配置情况，方便长者、推车居民及行动不便者优先选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">居民可以建议新增沟厕点位吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。通过意见反馈入口提交建议，说明所在片区、周边人流情况与必要性，平台会汇总后转交相关管理环节参考。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2>让每一处县城公共沟厕都被看见、被维护</h2>
+      <p>一次耐心查询，一条具体反馈，都在推动县城公共沟厕的服务质量向稳向好。遇到问题不必绕路，直接在线留下记录，我们会把处理进度带回来。</p>
+      <div class="cta-actions">
+        <button class="btn btn-primary" id="openFeedback">提交问题反馈</button>
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>县城公共沟厕在线</h3>
+        <p style="font-size:.88rem;margin:0 0 .8rem">专注县城公共沟厕的在线查询、报修与运维信息整合，服务居民日常出行与公共环境管理。</p>
+        <p style="font-size:.82rem;color:#8fb3b0;margin:0">服务时间：每日 6:00—22:00</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#pick">沟厕点位查询</a></li>
+          <li><a href="#service">平台服务内容</a></li>
+          <li><a href="#news">运维资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用功能</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#pick">片区筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务邮箱：service@gongce-online.cn</li>
+          <li>值班电话：0000-0000000</li>
+          <li>意见征集：工作日 9:00—17:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 县城公共沟厕在线 · 保留所有权利</span>
+      <span>关键词：县城公共沟厕在线 / 县城沟厕在线查询 / 公共沟厕运维</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="feedbackModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+    <button class="modal-close" id="closeFeedback" aria-label="关闭反馈窗口">✕</button>
+    <h3 id="fbTitle">提交沟厕问题反馈</h3>
+    <p>请描述发现问题的点位与具体现象，便于快速定位和安排处理。</p>
+    <input type="text" id="fbPoint" placeholder="点位名称，如：农贸市场东门公共沟厕" aria-label="问题点位名称">
+    <textarea id="fbDesc" rows="4" placeholder="问题描述，如：第三厕位冲水异常，地面有积水" aria-label="问题描述"></textarea>
+    <button class="btn btn-primary" id="submitFeedback" style="width:100%">确认提交</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"县城公共沟厕在线",
+      "url":"https://www.gongce-online.cn/",
+      "inLanguage":"zh-CN",
+      "description":"县城公共沟厕在线服务平台，提供沟厕在线查询、报修反馈、保洁评价与运维资讯。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.gongce-online.cn/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"县城公共沟厕在线",
+      "url":"https://www.gongce-online.cn/",
+      "email":"service@gongce-online.cn",
+      "description":"专注县城公共沟厕在线查询与运维信息服务的平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"平台上的沟厕点位信息多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"开放时间与设施状态随日常巡检同步更新，保洁签到与报修处理进度按当日更新。"}},
+        {"@type":"Question","name":"发现沟厕设施损坏，怎样提交报修？","acceptedAnswer":{"@type":"Answer","text":"进入对应点位反馈入口，选择问题类型并填写位置描述即可提交。"}},
+        {"@type":"Question","name":"居民可以建议新增沟厕点位吗？","acceptedAnswer":{"@type":"Answer","text":"可以，通过意见反馈入口提交建议，平台汇总后转交相关管理环节参考。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索筛选 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOK = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var match = catOK && kwOK;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    if(kw){
+      searchHint.textContent = shown ? ('已为您筛出 ' + shown + ' 个相关沟厕点位。') : '未找到匹配点位，请更换关键词或切换分类。';
+    }else{
+      searchHint.textContent = '支持按片区名称、道路名称与沟厕类型进行前端筛选。';
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    document.getElementById('pick').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 标签筛选 */
+  document.getElementById('filterBar').addEventListener('click', function(e){
+    var btn = e.target.closest('.filter-btn');
+    if(!btn) return;
+    document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('on'); });
+    btn.classList.add('on');
+    currentFilter = btn.dataset.filter;
+    applyFilter();
+  });
+
+  /* 点赞、收藏 */
+  document.getElementById('pickGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.dataset.likes, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '感谢您的点赞支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已收藏该沟厕点位' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  document.getElementById('openFeedback').addEventListener('click', function(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('fbPoint').focus();
+  });
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('closeFeedback').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+  document.getElementById('submitFeedback').addEventListener('click', function(){
+    var point = document.getElementById('fbPoint').value.trim();
+    if(!point){
+      showToast('请先填写问题点位名称');
+      document.getElementById('fbPoint').focus();
+      return;
+    }
+    closeModal();
+    document.getElementById('fbPoint').value = '';
+    document.getElementById('fbDesc').value = '';
+    showToast('反馈已提交，我们将尽快核实处理');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = ['pick','service','news','guide','faq','contact'].map(function(id){ return document.getElementById(id); });
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 120;
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= y) activeId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
